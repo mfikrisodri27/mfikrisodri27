@@ -18,7 +18,7 @@
 ### 🛠️ Languages and Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,c,cpp,php,python,java,flutter,dart,react,tailwind,bootstrap,mysql,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,c,cpp,php,laravel,python,java,flutter,dart,react,tailwind,bootstrap,mysql,git,github,vscode" />
 </p>
 
 ### 📊 GitHub Stats

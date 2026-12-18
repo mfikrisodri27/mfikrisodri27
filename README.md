@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi 👋, I'm Mfikrisodri</h1>
+<h1 align="center">Hi 👋, I'm M Fikri Sodri</h1>
 
 <h3 align="center">💻 Student | Web Developer | Tech Enthusiast 🇮🇩</h3>
 

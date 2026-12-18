@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi 👋, I'm Mfikrisodri</h1>
+<h1 align="center">Hi 👋, I'm M Fikri Sodri</h1>
 
 <h3 align="center">💻 Student | Web Developer | Tech Enthusiast 🇮🇩</h3>
 
@@ -15,11 +15,19 @@
 - 🚀 Love exploring new technologies
 - 🇮🇩 From Indonesia
 
-### 🛠️ Languages and Tools
+
+### 💻 Languages and Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,java,react,tailwind,bootstrap,mysql,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,java,c,cpp,cs,dart,kotlin,swift,ruby,go,rust" />
+  <br><br>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,angular,svelte,tailwind,bootstrap,sass,materialui,jquery,flutter,laravel,nodejs,express,django,flask" />
+  <br><br>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,supabase,redis,sqlite,git,github,gitlab,docker,kubernetes,linux,bash,figma,vscode" />
+  <br><br>
+  <img src="https://skillicons.dev/icons?i=androidstudio,idea,webstorm,wordpress,vercel,netlify,postman,stackoverflow,npm,pnpm,yarn,vite,webpack,arduino,raspberrypi,photoshop" />
 </p>
+
 
 ### 📊 GitHub Stats
 

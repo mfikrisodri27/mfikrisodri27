@@ -16,17 +16,13 @@
 - 🇮🇩 From Indonesia
 
 
-### 💻 Languages and Tools
+
+### Languages and Tools:
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,java,c,cpp,cs,dart,kotlin,swift,ruby,go,rust" />
-  <br><br>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,angular,svelte,tailwind,bootstrap,sass,materialui,jquery,flutter,laravel,nodejs,express,django,flask" />
-  <br><br>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,supabase,redis,sqlite,git,github,gitlab,docker,kubernetes,linux,bash,figma,vscode" />
-  <br><br>
-  <img src="https://skillicons.dev/icons?i=androidstudio,idea,webstorm,wordpress,vercel,netlify,postman,stackoverflow,npm,pnpm,yarn,vite,webpack,arduino,raspberrypi,photoshop" />
+  <img src="https://skillicons.dev/icons?i=android,bootstrap,c,cpp,cs,dart,flutter,git,html,java,kotlin,laravel,linux,mysql,nodejs,php,postgres,python,react,tailwind,vue,vscode,js,ts,css,github,figma,firebase,mongodb,nextjs,express,django,docker,wordpress,redis,sass,jquery,redux,npm,webpack,vite,vercel,postman,ubuntu,go,rust,ruby,swift,photoshop,illustrator" />
 </p>
+
 
 
 ### 📊 GitHub Stats
